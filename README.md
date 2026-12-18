@@ -8,7 +8,7 @@ The system helps replace manual registers, strengthen office security and keep v
 
 ## 📸 Screenshot
 
-![Visitor Management System](images/visitor-management.jpg)
+![Visitor Management System](visitor-management.jpg)
 
 > Put your jpg image inside an `images` folder and name it `visitor-management.jpg` (or change the file name in the line above).
 
